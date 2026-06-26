@@ -1,0 +1,11 @@
+nctid,title,condition,phase,enrollment
+NCT01946815,Effect of Atorvastatin on Fractional Flow Reserve in Coronary Artery Disease,Coronary Artery Disease,PHASE3,119
+NCT00288535,Treatment of Bifurcated Coronary Lesions With Cypher™-Stent,Coronary Artery Disease,PHASE4,200
+NCT07263035,Urine Sodium-Driven Diuretic Adjustment Strategy in Acute Decompensated Heart Failure,"Heart Failure,Heart Failure - NYHA II - IV,Heart Failure Acute,Acute Heart Failure (AHF)",PHASE4,600
+NCT04067635,Primary Mitral Regurgitation Repair,"Mitral Valve Insufficiency,Mitral Valve Prolapse,Chronic Mitral Disease,Mitral Regurgitation,Mitral Valve Disease,Degenerative Mitral Valve Disease,Myxomatous Mitral Valve Degeneration,Ventricular Remodeling","",116
+NCT07515508,Multimodal Phenotyping In Patients Referred With Acute Cardiac faiLurE,"Cardiogenic Shock,Acute Heart Failure (AHF)","",600
+NCT04414878,VitaFlow™ II Transcatheter Aortic Valve System Pre-market Trial,Aortic Stenosis,NA,145
+NCT04962178,Evaluate Early Invasive Strategy for Patients With STEMI Presenting 24-48 Hours From Symptom Onset,ST-segment Elevation Myocardial Infarction (STEMI),NA,366
+NCT03419325,A Genomic Approach for Clopidogrel in Caribbean Hispanics,"Cardiovascular Disease (CVD),Stroke,Acute Coronary Syndrome,Peripheral Arterial Disease,Coronary Artery Disease,Myocardial Infarction",EARLY_PHASE1,150
+NCT06661876,Cardiac RadiothErapy For hEart faiLure,"Heart Failure,Non-ischemic Cardiomyopathy,Ischemic Cardiomyopathy",NA,40
+NCT02111876,Systematic Follow-up of Patients Surviving an Episode of Acute Hypercapnic Respiratory Failure in the ICU,Acute Hypercapnic Respiratory Failure,"",60

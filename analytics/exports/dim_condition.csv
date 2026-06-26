@@ -1,0 +1,71 @@
+condition_key,condition_name
+1,Adenoviral haemorrhagic cystitis
+2,Aggression
+3,Anaemia
+4,Angioedema
+5,Back pain
+6,Blood count abnormal
+7,Cellulitis
+8,Cerebrovascular accident
+9,Chemical poisoning
+10,Cholecystectomy
+11,Cough
+12,DRUG ADMINISTRATION ERROR
+13,Death
+14,Device dislocation
+15,Diarrhoea
+16,Dizziness
+17,Drug hypersensitivity
+18,Drug ineffective
+19,Dry mouth
+20,Dyspepsia
+21,Dysphonia
+22,Dyspnoea
+23,Dyspnoea exertional
+24,Epistaxis
+25,Erection increased
+26,Fall
+27,Feeling abnormal
+28,Fluid retention
+29,Gastric disorder
+30,Haematoma
+31,Haemoglobin decreased
+32,"Hallucination, visual"
+33,Headache
+34,Heart rate decreased
+35,Hepatic enzyme decreased
+36,Hepatic enzyme increased
+37,Hot flush
+38,Hypertension
+39,Hyponatraemia
+40,Listeriosis
+41,Liver function test abnormal
+42,Localised oedema
+43,Loss of consciousness
+44,Malaise
+45,Meconium stain
+46,Metastases to spine
+47,Nasal congestion
+48,Nasopharyngitis
+49,Nausea
+50,No therapeutic response
+51,Oedema
+52,Oedema peripheral
+53,Overdose
+54,Peripheral swelling
+55,Pneumonia
+56,Pollakiuria
+57,Posterior reversible encephalopathy syndrome
+58,Proctalgia
+59,Respiratory failure
+60,Respiratory tract infection
+61,Rhinorrhoea
+62,Sopor
+63,Subdural haematoma
+64,Swelling
+65,Swollen tongue
+66,Tremor
+67,Tuberculosis of central nervous system
+68,Type IV hypersensitivity reaction
+69,Unevaluable event
+70,Vomiting
